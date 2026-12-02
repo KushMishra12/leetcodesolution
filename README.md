@@ -20,6 +20,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0389-find-the-difference](https://github.com/KushMishra12/leetcodesolution/tree/master/0389-find-the-difference) |
 | [0496-next-greater-element-i](https://github.com/KushMishra12/leetcodesolution/tree/master/0496-next-greater-element-i) |
 | [0500-keyboard-row](https://github.com/KushMishra12/leetcodesolution/tree/master/0500-keyboard-row) |
+| [0575-distribute-candies](https://github.com/KushMishra12/leetcodesolution/tree/master/0575-distribute-candies) |
 | [0771-jewels-and-stones](https://github.com/KushMishra12/leetcodesolution/tree/master/0771-jewels-and-stones) |
 | [0804-unique-morse-code-words](https://github.com/KushMishra12/leetcodesolution/tree/master/0804-unique-morse-code-words) |
 | [0961-n-repeated-element-in-size-2n-array](https://github.com/KushMishra12/leetcodesolution/tree/master/0961-n-repeated-element-in-size-2n-array) |
@@ -142,6 +143,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0500-keyboard-row](https://github.com/KushMishra12/leetcodesolution/tree/master/0500-keyboard-row) |
 | [0506-relative-ranks](https://github.com/KushMishra12/leetcodesolution/tree/master/0506-relative-ranks) |
 | [0561-array-partition](https://github.com/KushMishra12/leetcodesolution/tree/master/0561-array-partition) |
+| [0575-distribute-candies](https://github.com/KushMishra12/leetcodesolution/tree/master/0575-distribute-candies) |
 | [0628-maximum-product-of-three-numbers](https://github.com/KushMishra12/leetcodesolution/tree/master/0628-maximum-product-of-three-numbers) |
 | [0704-binary-search](https://github.com/KushMishra12/leetcodesolution/tree/master/0704-binary-search) |
 | [0804-unique-morse-code-words](https://github.com/KushMishra12/leetcodesolution/tree/master/0804-unique-morse-code-words) |
