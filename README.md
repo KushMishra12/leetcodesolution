@@ -150,6 +150,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0561-array-partition](https://github.com/KushMishra12/leetcodesolution/tree/master/0561-array-partition) |
 | [0575-distribute-candies](https://github.com/KushMishra12/leetcodesolution/tree/master/0575-distribute-candies) |
 | [0628-maximum-product-of-three-numbers](https://github.com/KushMishra12/leetcodesolution/tree/master/0628-maximum-product-of-three-numbers) |
+| [0682-baseball-game](https://github.com/KushMishra12/leetcodesolution/tree/master/0682-baseball-game) |
 | [0704-binary-search](https://github.com/KushMishra12/leetcodesolution/tree/master/0704-binary-search) |
 | [0804-unique-morse-code-words](https://github.com/KushMishra12/leetcodesolution/tree/master/0804-unique-morse-code-words) |
 | [0922-sort-array-by-parity-ii](https://github.com/KushMishra12/leetcodesolution/tree/master/0922-sort-array-by-parity-ii) |
@@ -217,6 +218,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0043-multiply-strings](https://github.com/KushMishra12/leetcodesolution/tree/master/0043-multiply-strings) |
 | [0258-add-digits](https://github.com/KushMishra12/leetcodesolution/tree/master/0258-add-digits) |
 | [0412-fizz-buzz](https://github.com/KushMishra12/leetcodesolution/tree/master/0412-fizz-buzz) |
+| [0682-baseball-game](https://github.com/KushMishra12/leetcodesolution/tree/master/0682-baseball-game) |
 | [1389-create-target-array-in-the-given-order](https://github.com/KushMishra12/leetcodesolution/tree/master/1389-create-target-array-in-the-given-order) |
 | [1518-water-bottles](https://github.com/KushMishra12/leetcodesolution/tree/master/1518-water-bottles) |
 | [2073-time-needed-to-buy-tickets](https://github.com/KushMishra12/leetcodesolution/tree/master/2073-time-needed-to-buy-tickets) |
@@ -300,6 +302,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0155-min-stack](https://github.com/KushMishra12/leetcodesolution/tree/master/0155-min-stack) |
 | [0234-palindrome-linked-list](https://github.com/KushMishra12/leetcodesolution/tree/master/0234-palindrome-linked-list) |
 | [0496-next-greater-element-i](https://github.com/KushMishra12/leetcodesolution/tree/master/0496-next-greater-element-i) |
+| [0682-baseball-game](https://github.com/KushMishra12/leetcodesolution/tree/master/0682-baseball-game) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/KushMishra12/leetcodesolution/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 ## Bracket Sequences
 |  |
