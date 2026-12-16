@@ -98,6 +98,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0771-jewels-and-stones](https://github.com/KushMishra12/leetcodesolution/tree/master/0771-jewels-and-stones) |
 | [0804-unique-morse-code-words](https://github.com/KushMishra12/leetcodesolution/tree/master/0804-unique-morse-code-words) |
 | [0844-backspace-string-compare](https://github.com/KushMishra12/leetcodesolution/tree/master/0844-backspace-string-compare) |
+| [1047-remove-all-adjacent-duplicates-in-string](https://github.com/KushMishra12/leetcodesolution/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [1108-defanging-an-ip-address](https://github.com/KushMishra12/leetcodesolution/tree/master/1108-defanging-an-ip-address) |
 | [1544-make-the-string-great](https://github.com/KushMishra12/leetcodesolution/tree/master/1544-make-the-string-great) |
 | [1556-thousand-separator](https://github.com/KushMishra12/leetcodesolution/tree/master/1556-thousand-separator) |
@@ -308,6 +309,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0496-next-greater-element-i](https://github.com/KushMishra12/leetcodesolution/tree/master/0496-next-greater-element-i) |
 | [0682-baseball-game](https://github.com/KushMishra12/leetcodesolution/tree/master/0682-baseball-game) |
 | [0844-backspace-string-compare](https://github.com/KushMishra12/leetcodesolution/tree/master/0844-backspace-string-compare) |
+| [1047-remove-all-adjacent-duplicates-in-string](https://github.com/KushMishra12/leetcodesolution/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [1544-make-the-string-great](https://github.com/KushMishra12/leetcodesolution/tree/master/1544-make-the-string-great) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/KushMishra12/leetcodesolution/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 ## Bracket Sequences
