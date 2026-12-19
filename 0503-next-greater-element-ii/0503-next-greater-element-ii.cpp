@@ -8,13 +8,15 @@ public:
           while( !s.empty()   && s.top()<=nums[i%n]){
             s.pop();
           }
-          if(i<n){
           if(s.empty()){
+            if(i<n){
             ans[i]=-1;
+            }
           }
           else{
+            if(i<n){
             ans[i]=s.top();
-          }
+            }
           }
           s.push(nums[i%n]);
     }
