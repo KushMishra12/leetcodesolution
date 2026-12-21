@@ -311,6 +311,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0094-binary-tree-inorder-traversal](https://github.com/KushMishra12/leetcodesolution/tree/master/0094-binary-tree-inorder-traversal) |
 | [0144-binary-tree-preorder-traversal](https://github.com/KushMishra12/leetcodesolution/tree/master/0144-binary-tree-preorder-traversal) |
 | [0155-min-stack](https://github.com/KushMishra12/leetcodesolution/tree/master/0155-min-stack) |
+| [0232-implement-queue-using-stacks](https://github.com/KushMishra12/leetcodesolution/tree/master/0232-implement-queue-using-stacks) |
 | [0234-palindrome-linked-list](https://github.com/KushMishra12/leetcodesolution/tree/master/0234-palindrome-linked-list) |
 | [0496-next-greater-element-i](https://github.com/KushMishra12/leetcodesolution/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/KushMishra12/leetcodesolution/tree/master/0503-next-greater-element-ii) |
@@ -379,6 +380,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Queue
 |  |
 | ------- |
+| [0232-implement-queue-using-stacks](https://github.com/KushMishra12/leetcodesolution/tree/master/0232-implement-queue-using-stacks) |
 | [0239-sliding-window-maximum](https://github.com/KushMishra12/leetcodesolution/tree/master/0239-sliding-window-maximum) |
 | [0387-first-unique-character-in-a-string](https://github.com/KushMishra12/leetcodesolution/tree/master/0387-first-unique-character-in-a-string) |
 | [2073-time-needed-to-buy-tickets](https://github.com/KushMishra12/leetcodesolution/tree/master/2073-time-needed-to-buy-tickets) |
@@ -475,6 +477,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0155-min-stack](https://github.com/KushMishra12/leetcodesolution/tree/master/0155-min-stack) |
+| [0232-implement-queue-using-stacks](https://github.com/KushMishra12/leetcodesolution/tree/master/0232-implement-queue-using-stacks) |
 ## Sliding Window
 |  |
 | ------- |
