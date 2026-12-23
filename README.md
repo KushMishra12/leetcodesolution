@@ -30,6 +30,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2295-replace-elements-in-an-array](https://github.com/KushMishra12/leetcodesolution/tree/master/2295-replace-elements-in-an-array) |
 | [2441-largest-positive-integer-that-exists-with-its-negative](https://github.com/KushMishra12/leetcodesolution/tree/master/2441-largest-positive-integer-that-exists-with-its-negative) |
 | [3289-the-two-sneaky-numbers-of-digitville](https://github.com/KushMishra12/leetcodesolution/tree/master/3289-the-two-sneaky-numbers-of-digitville) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/KushMishra12/leetcodesolution/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3945-digit-frequency-score](https://github.com/KushMishra12/leetcodesolution/tree/master/3945-digit-frequency-score) |
 ## Math
 |  |
@@ -112,6 +113,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2864-maximum-odd-binary-number](https://github.com/KushMishra12/leetcodesolution/tree/master/2864-maximum-odd-binary-number) |
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/KushMishra12/leetcodesolution/tree/master/2914-minimum-number-of-changes-to-make-binary-string-beautiful) |
 | [2942-find-words-containing-character](https://github.com/KushMishra12/leetcodesolution/tree/master/2942-find-words-containing-character) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/KushMishra12/leetcodesolution/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3798-largest-even-number](https://github.com/KushMishra12/leetcodesolution/tree/master/3798-largest-even-number) |
 | [3884-first-matching-character-from-both-ends](https://github.com/KushMishra12/leetcodesolution/tree/master/3884-first-matching-character-from-both-ends) |
 ## Binary Search
@@ -264,6 +266,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2089-find-target-indices-after-sorting-array](https://github.com/KushMishra12/leetcodesolution/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2441-largest-positive-integer-that-exists-with-its-negative](https://github.com/KushMishra12/leetcodesolution/tree/master/2441-largest-positive-integer-that-exists-with-its-negative) |
 | [2974-minimum-number-game](https://github.com/KushMishra12/leetcodesolution/tree/master/2974-minimum-number-game) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/KushMishra12/leetcodesolution/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/KushMishra12/leetcodesolution/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Divide and Conquer
 |  |
@@ -276,6 +279,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0383-ransom-note](https://github.com/KushMishra12/leetcodesolution/tree/master/0383-ransom-note) |
 | [0387-first-unique-character-in-a-string](https://github.com/KushMishra12/leetcodesolution/tree/master/0387-first-unique-character-in-a-string) |
 | [1267-count-servers-that-communicate](https://github.com/KushMishra12/leetcodesolution/tree/master/1267-count-servers-that-communicate) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/KushMishra12/leetcodesolution/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Boyer–Moore Majority Vote Algorithm
 |  |
 | ------- |
@@ -392,6 +396,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0561-array-partition](https://github.com/KushMishra12/leetcodesolution/tree/master/0561-array-partition) |
 | [1323-maximum-69-number](https://github.com/KushMishra12/leetcodesolution/tree/master/1323-maximum-69-number) |
 | [2864-maximum-odd-binary-number](https://github.com/KushMishra12/leetcodesolution/tree/master/2864-maximum-odd-binary-number) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/KushMishra12/leetcodesolution/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3723-maximize-sum-of-squares-of-digits](https://github.com/KushMishra12/leetcodesolution/tree/master/3723-maximize-sum-of-squares-of-digits) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/KushMishra12/leetcodesolution/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Monotonic Stack
