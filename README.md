@@ -427,6 +427,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0100-same-tree](https://github.com/KushMishra12/leetcodesolution/tree/master/0100-same-tree) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/KushMishra12/leetcodesolution/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0144-binary-tree-preorder-traversal](https://github.com/KushMishra12/leetcodesolution/tree/master/0144-binary-tree-preorder-traversal) |
+| [0543-diameter-of-binary-tree](https://github.com/KushMishra12/leetcodesolution/tree/master/0543-diameter-of-binary-tree) |
 | [0872-leaf-similar-trees](https://github.com/KushMishra12/leetcodesolution/tree/master/0872-leaf-similar-trees) |
 ## Depth-First Search
 |  |
@@ -435,6 +436,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0100-same-tree](https://github.com/KushMishra12/leetcodesolution/tree/master/0100-same-tree) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/KushMishra12/leetcodesolution/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0144-binary-tree-preorder-traversal](https://github.com/KushMishra12/leetcodesolution/tree/master/0144-binary-tree-preorder-traversal) |
+| [0543-diameter-of-binary-tree](https://github.com/KushMishra12/leetcodesolution/tree/master/0543-diameter-of-binary-tree) |
 | [0872-leaf-similar-trees](https://github.com/KushMishra12/leetcodesolution/tree/master/0872-leaf-similar-trees) |
 | [1267-count-servers-that-communicate](https://github.com/KushMishra12/leetcodesolution/tree/master/1267-count-servers-that-communicate) |
 ## Breadth-First Search
@@ -450,6 +452,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0100-same-tree](https://github.com/KushMishra12/leetcodesolution/tree/master/0100-same-tree) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/KushMishra12/leetcodesolution/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0144-binary-tree-preorder-traversal](https://github.com/KushMishra12/leetcodesolution/tree/master/0144-binary-tree-preorder-traversal) |
+| [0543-diameter-of-binary-tree](https://github.com/KushMishra12/leetcodesolution/tree/master/0543-diameter-of-binary-tree) |
 | [0872-leaf-similar-trees](https://github.com/KushMishra12/leetcodesolution/tree/master/0872-leaf-similar-trees) |
 ## Matrix
 |  |
@@ -501,4 +504,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0239-sliding-window-maximum](https://github.com/KushMishra12/leetcodesolution/tree/master/0239-sliding-window-maximum) |
+## DP on Trees
+|  |
+| ------- |
+| [0543-diameter-of-binary-tree](https://github.com/KushMishra12/leetcodesolution/tree/master/0543-diameter-of-binary-tree) |
 <!---LeetCode Topics End-->
