@@ -11,11 +11,9 @@ public:
         }
         int count=0;
         for(int i=0;i<words1.size();i++){
-            for(int j=0;j<words2.size();j++){
-                if(words1[i]==words2[j] && freq1[words1[i]]==1 && freq2[words2[j]]==1){
+                if(freq1[words1[i]]==1 && freq2[words1[i]]==1){
                     count++;
                 }
-            }
         }
         return count;
     }
