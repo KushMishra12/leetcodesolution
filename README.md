@@ -438,6 +438,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0110-balanced-binary-tree](https://github.com/KushMishra12/leetcodesolution/tree/master/0110-balanced-binary-tree) |
 | [0112-path-sum](https://github.com/KushMishra12/leetcodesolution/tree/master/0112-path-sum) |
 | [0144-binary-tree-preorder-traversal](https://github.com/KushMishra12/leetcodesolution/tree/master/0144-binary-tree-preorder-traversal) |
+| [0226-invert-binary-tree](https://github.com/KushMishra12/leetcodesolution/tree/master/0226-invert-binary-tree) |
 | [0543-diameter-of-binary-tree](https://github.com/KushMishra12/leetcodesolution/tree/master/0543-diameter-of-binary-tree) |
 | [0872-leaf-similar-trees](https://github.com/KushMishra12/leetcodesolution/tree/master/0872-leaf-similar-trees) |
 ## Depth-First Search
@@ -449,6 +450,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0110-balanced-binary-tree](https://github.com/KushMishra12/leetcodesolution/tree/master/0110-balanced-binary-tree) |
 | [0112-path-sum](https://github.com/KushMishra12/leetcodesolution/tree/master/0112-path-sum) |
 | [0144-binary-tree-preorder-traversal](https://github.com/KushMishra12/leetcodesolution/tree/master/0144-binary-tree-preorder-traversal) |
+| [0226-invert-binary-tree](https://github.com/KushMishra12/leetcodesolution/tree/master/0226-invert-binary-tree) |
 | [0543-diameter-of-binary-tree](https://github.com/KushMishra12/leetcodesolution/tree/master/0543-diameter-of-binary-tree) |
 | [0872-leaf-similar-trees](https://github.com/KushMishra12/leetcodesolution/tree/master/0872-leaf-similar-trees) |
 | [1267-count-servers-that-communicate](https://github.com/KushMishra12/leetcodesolution/tree/master/1267-count-servers-that-communicate) |
@@ -459,6 +461,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0102-binary-tree-level-order-traversal](https://github.com/KushMishra12/leetcodesolution/tree/master/0102-binary-tree-level-order-traversal) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/KushMishra12/leetcodesolution/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0112-path-sum](https://github.com/KushMishra12/leetcodesolution/tree/master/0112-path-sum) |
+| [0226-invert-binary-tree](https://github.com/KushMishra12/leetcodesolution/tree/master/0226-invert-binary-tree) |
 | [1267-count-servers-that-communicate](https://github.com/KushMishra12/leetcodesolution/tree/master/1267-count-servers-that-communicate) |
 ## Binary Tree
 |  |
@@ -470,6 +473,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0110-balanced-binary-tree](https://github.com/KushMishra12/leetcodesolution/tree/master/0110-balanced-binary-tree) |
 | [0112-path-sum](https://github.com/KushMishra12/leetcodesolution/tree/master/0112-path-sum) |
 | [0144-binary-tree-preorder-traversal](https://github.com/KushMishra12/leetcodesolution/tree/master/0144-binary-tree-preorder-traversal) |
+| [0226-invert-binary-tree](https://github.com/KushMishra12/leetcodesolution/tree/master/0226-invert-binary-tree) |
 | [0543-diameter-of-binary-tree](https://github.com/KushMishra12/leetcodesolution/tree/master/0543-diameter-of-binary-tree) |
 | [0872-leaf-similar-trees](https://github.com/KushMishra12/leetcodesolution/tree/master/0872-leaf-similar-trees) |
 ## Matrix
