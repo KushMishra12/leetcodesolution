@@ -148,6 +148,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0027-remove-element](https://github.com/KushMishra12/leetcodesolution/tree/master/0027-remove-element) |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/KushMishra12/leetcodesolution/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
+| [0053-maximum-subarray](https://github.com/KushMishra12/leetcodesolution/tree/master/0053-maximum-subarray) |
 | [0088-merge-sorted-array](https://github.com/KushMishra12/leetcodesolution/tree/master/0088-merge-sorted-array) |
 | [0137-single-number-ii](https://github.com/KushMishra12/leetcodesolution/tree/master/0137-single-number-ii) |
 | [0169-majority-element](https://github.com/KushMishra12/leetcodesolution/tree/master/0169-majority-element) |
@@ -285,6 +286,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Divide and Conquer
 |  |
 | ------- |
+| [0053-maximum-subarray](https://github.com/KushMishra12/leetcodesolution/tree/master/0053-maximum-subarray) |
 | [0169-majority-element](https://github.com/KushMishra12/leetcodesolution/tree/master/0169-majority-element) |
 ## Counting
 |  |
@@ -382,6 +384,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0022-generate-parentheses](https://github.com/KushMishra12/leetcodesolution/tree/master/0022-generate-parentheses) |
+| [0053-maximum-subarray](https://github.com/KushMishra12/leetcodesolution/tree/master/0053-maximum-subarray) |
 | [0392-is-subsequence](https://github.com/KushMishra12/leetcodesolution/tree/master/0392-is-subsequence) |
 | [0509-fibonacci-number](https://github.com/KushMishra12/leetcodesolution/tree/master/0509-fibonacci-number) |
 | [1137-n-th-tribonacci-number](https://github.com/KushMishra12/leetcodesolution/tree/master/1137-n-th-tribonacci-number) |
