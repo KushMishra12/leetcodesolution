@@ -4,7 +4,7 @@ public:
         long long currsum=0;
         long long maxsum=nums[0];
         for(int i=0;i<nums.size();i++){
-            if(nums.size()==0){
+            if(nums.size()<0){
                 return 0;
             }
             currsum=max((long long)nums[i],nums[i]+currsum);
